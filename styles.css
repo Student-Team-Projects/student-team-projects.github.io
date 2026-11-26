@@ -61,6 +61,8 @@ h1 { margin: .45rem 0 1rem; font-weight: 500; font-size: clamp(2.7rem, 6.4vw, 5.
 .lede { font-size: clamp(1rem, 2vw, 1.2rem); max-width: 37rem; color: #eff3f9; }
 .supervisor { margin-top: 1.3rem; color: #d3e2f3; }
 .supervisor strong { color: #fff; margin-left: .28em; }
+.profile-links { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin-top: .35rem; }
+.profile-links a { color: #b9decf; }
 
 .catalog { padding-top: clamp(2rem, 5vw, 3.75rem); }
 h2 { font-size: clamp(1.8rem, 3vw, 2.65rem); font-weight: 500; margin-bottom: 1.25rem; }
