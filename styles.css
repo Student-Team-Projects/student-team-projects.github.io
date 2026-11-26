@@ -28,6 +28,10 @@ a:focus-visible { outline: 3px solid #4484e0; outline-offset: 4px; }
 }
 .brand { font-weight: 750; letter-spacing: -.035em; }
 .masthead a, footer { font-size: .9375rem; }
+.mast-links, .languages { display: flex; align-items: center; }
+.mast-links { flex-wrap: wrap; gap: .5rem 1.25rem; }
+.languages { gap: .65rem; font-size: .9375rem; }
+.languages [aria-current="page"] { font-weight: 700; }
 
 .intro {
   position: relative;
